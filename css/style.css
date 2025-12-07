@@ -1,0 +1,284 @@
+:root {
+    --yasil: #a1c927; 
+    --qirmizi: #fd634d;
+}
+
+
+
+header {
+    position: relative;
+    min-height: 100vh;
+    background: url('../img/headergb.jpg') 55% 50%/cover;
+    text-align: center;
+}
+
+nav { padding: 4.4vh 3.1vw }
+menu { padding: 10px 0 0 0 }
+
+
+menu a{
+    font:bold 13px "Avenir Next Rounded Std";
+    text-transform: uppercase;
+    color: #fff;
+}
+
+h1{
+    font: 40px "Myriad Pro";
+    text-transform: uppercase;
+    color: #fff;
+}
+
+
+h5{
+    font: 15px "Myriad Pro";
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.txt-green{
+    color: #a1c927;
+}
+.txt-red{
+    color: #fd634d;
+}
+.txt-ag{
+    color: #fff;
+}
+
+
+
+#title{
+    position: absolute;
+    width: 100%;
+    bottom: 14vh;
+}
+
+
+.bg-green{
+    background-color: var(--yasil);
+}
+.bg-red{
+    background-color: var(--qirmizi);
+}
+.bg-ag{
+    background: #fff;
+}
+
+article{
+    width: 100%;
+    margin: auto;
+    padding:15px 10px;
+}
+i{
+    font-size: 60px;
+    color: #fff;
+    margin-top: 5px;
+}
+h2{
+    font: 400 24px "Open Sans";
+    padding: 15px 0 20px 0;
+}
+.row p{
+    font: 14px "Proxima Nova";
+}
+.row a:hover{
+    color: gray;
+    transition: .3s;
+}
+
+
+#fitness{
+    background: url('/img/fitnessfirst.jpg') center/cover;
+    height: 50vh;
+}
+#body{
+    background: url('/img/yourbody.jpg') center/cover;
+    height: 50vh;
+}
+#lifestyle{
+    background: url('/img/lifestyle.jpg') center/cover;
+    height: 50vh;
+}
+#summeroffun{
+    background: url('/img/summeroffun.jpg') center/cover;
+}
+#grape{
+    background: url('/img/grape.jpg') center/cover;
+}
+#mango{
+    background: url('/img/mango.jpg') center/cover;
+}
+#bigidea{
+    background: url('/img/footerbg.jpg') center/cover;
+    height: 100vh;
+}
+
+
+.col{
+    text-align: center;
+    padding: 15px 0;
+}
+h6{
+    font:400 14px "Montserrat";;
+    text-transform: uppercase;
+}
+h4{
+    font:400 35px "Open Sans";
+    text-transform: uppercase;
+}
+
+.col i{
+    color: gray;
+    font-size: 14px;
+}
+.col p{
+    font-size:400 14px "Open Sans";
+    color: #656e74;
+}
+.col a{
+    color: #a1c927;
+    text-decoration: underline;
+}
+
+.vh50{
+    height: 50vh;
+}
+
+.aleft{
+    text-align: left;
+    padding: 20px 0 0 20px;
+}
+
+
+
+.foot{
+    width: 100%;
+}
+h3{
+    font:400 45px "Open Sans";
+    color: #ffffff;
+    text-align: center;
+}
+.txt-foot{
+    font-size:400 16px "Open Sans";
+    color: #ffffff;
+    text-align: center;
+}
+
+.position{
+    padding-top: 25vh;
+}
+
+.info{
+    background: #0c1119;
+    padding: 20px 20px;
+}
+
+.same-bas{
+    font-size:400 15px "Open Sans";
+    color: #ffffff;
+    padding: 25px 0;
+}
+
+.same-lorem{
+    font-size:400 14px "Open Sans";
+    color: #8297a7;
+}
+.resources i{
+    font-size: 30px;
+    margin: 0 5px;
+}
+#fcb:hover{
+    color: #2e3092;
+}
+#x:hover{
+    color: #00adef;
+}
+#ytb:hover{
+    color: #ed3123;
+}
+#in:hover{
+    color: #16198f;
+}
+.form{
+    padding: 20px 20px;
+}
+input{
+    width: 100%;
+    margin: 4px 0;
+    border-radius: 6px;
+    height: 30px;
+    padding-left: 20px;
+}
+button{
+    color: #fff;
+    background: #a1c927;
+    border-radius: 6px;
+    height: 30px;
+}
+
+
+
+
+@media only screen and (min-width: 768px) {
+
+    header{
+        text-align: initial;
+    }
+    menu{
+        float: right;
+    }
+    menu li{
+        display: inline-block;
+        padding: 0 1.85vw;
+    }
+    #title { 
+        width: initial;
+        left: 7.2vw; 
+    }
+
+    .container{
+        width: 1180px;
+        margin: auto;
+    }
+    
+
+     .row::after {
+        display: table;
+        content: '';
+        clear: both;
+    }
+    article{
+        width: 25%;
+    }
+    .fleft{float: left;}
+    .fright{float: right;}
+    .width66{width: 66.66%;}
+    .width33{width: 33.33%;}
+
+
+    .resources{
+        width: 25%;
+    }
+    .container1{
+        width: 1180px;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .form{
+        width: 1180px;
+        margin: auto;
+        display: flex;
+        justify-content: flex-end;
+    }
+    #name{
+        width: 130px;
+    }
+    #email{
+        width: 260px;
+    }
+
+}
